@@ -1,4 +1,4 @@
-package uuid
+package uuid7_utils
 
 import (
 	"crypto/rand"
